@@ -1,0 +1,1 @@
+// Envío de mensajes de factura a RabbitMQ

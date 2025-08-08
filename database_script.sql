@@ -1,0 +1,1 @@
+-- Script MySQL completo para todas las tablas y datos de prueba.

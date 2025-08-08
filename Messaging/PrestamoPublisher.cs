@@ -1,0 +1,1 @@
+// Envío de mensajes de préstamo a RabbitMQ

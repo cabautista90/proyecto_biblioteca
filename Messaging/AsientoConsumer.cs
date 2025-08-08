@@ -1,0 +1,1 @@
+// Consumo y registro de asientos contables desde RabbitMQ
